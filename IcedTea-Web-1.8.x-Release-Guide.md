@@ -13,7 +13,7 @@ When run this then creates a draft release:
 
 Once the build has completed, it will upload the artefacts to the release:
 
-<img width="1162" alt="Screenshot 2021-02-17 at 12 15 36" src="https://user-images.githubusercontent.com/20224954/108203028-d9f89480-7119-11eb-8cd4-ec5d776e80a4.png">
+![Screenshot 2021-02-18 at 10 58 53](https://user-images.githubusercontent.com/20224954/108347358-50f46280-71d8-11eb-8bde-08f9209fc4c6.png)
 
 For now, I've left the final step of publishing the draft release as manual (I figured it would be a good way of checking the release and adding any release notes etc. We can automate that part too if required though.
 
