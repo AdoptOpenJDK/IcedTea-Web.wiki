@@ -15,6 +15,6 @@ Once the build has completed, it will upload the artefacts to the release:
 
 ![Screenshot 2021-02-18 at 10 58 53](https://user-images.githubusercontent.com/20224954/108347358-50f46280-71d8-11eb-8bde-08f9209fc4c6.png)
 
-For now, I've left the final step of publishing the draft release as manual (I figured it would be a good way of checking the release and adding any release notes etc. We can automate that part too if required though.
+For now, I've left the final step of publishing the draft release as manual (I figured it would be a good way of checking the release and adding any release notes etc. We can automate that part too if required though).
 
 3. Click `Edit draft`, add any release notes and then click the green `Publish Release` button to make the release public.
