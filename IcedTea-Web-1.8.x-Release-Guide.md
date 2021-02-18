@@ -2,6 +2,8 @@
 
 In order to cut a new release, you must first update the codebase. See [this commit](https://github.com/AdoptOpenJDK/IcedTea-Web/commit/fed2f5b696618452c2432fa1879f31dc1eaef4ae) as an example of how to do this.
 
+Once the codebase is ready for release follow the below steps:
+
 The following [workflow](https://github.com/AdoptOpenJDK/IcedTea-Web/blob/1.8/.github/workflows/build.yml) is used to trigger this
 
 1. Navigate to the [Actions Tab](https://github.com/AdoptOpenJDK/IcedTea-Web/actions?query=workflow%3ABuild)
