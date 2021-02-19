@@ -22,3 +22,7 @@ Once the build has completed, it will upload the artefacts to the release:
 For now, I've left the final step of publishing the draft release as manual (I figured it would be a good way of checking the release and adding any release notes etc. We can automate that part too if required though).
 
 3. Click `Edit draft`, add any release notes and then click the green `Publish Release` button to make the release public.
+
+
+# Update the website
+Add the new release to the icedtea-web page here: https://github.com/AdoptOpenJDK/openjdk-website/blob/master/src/handlebars/icedtea-web.handlebars
