@@ -1,6 +1,6 @@
 # IcedTea-Web 1.8.x is now released via GitHub Actions.
 
-In order to cut a new release, you must first update the codebase. See [this commit](https://github.com/AdoptOpenJDK/IcedTea-Web/commit/fed2f5b696618452c2432fa1879f31dc1eaef4ae) as an example of how to do this.
+In order to cut a new release, you must first update the codebase. See [this commit](https://github.com/AdoptOpenJDK/IcedTea-Web/commit/620b7075144569c19c1506f5c01b4dc9ca62bce2) as an example of how to do this.
 
 Once the codebase is ready for release follow the below steps:
 
